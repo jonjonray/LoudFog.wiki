@@ -1,4 +1,4 @@
-![](https://s3-us-west-1.amazonaws.com/loudfog/Home+Page+(Signed+Out).png=250x250)
+![](https://s3-us-west-1.amazonaws.com/loudfog/Home+Page+(Signed+Out).png)
 
 
 
