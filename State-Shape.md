@@ -4,7 +4,7 @@
     users:{
       1: {
         id: 1,
-        name: "Fake Name"
+        username: "Fake Name"
         songs: [1,4,17,21,3],
         likes: [20,30,4,7],
         cover_picture_url: "/fake_url"
@@ -13,8 +13,7 @@
     songs:{
       5: {
         id: 5,
-        author_id: 1,
-        reposters: [1,2,3,4,5],
+        user_id: 1,
         likers: [1,2,3,4,5],
         song_url: "/fake_url",
         album_art_url: "/another_fake_url",
@@ -30,5 +29,9 @@
       }
     }
   }
+  session: {
+     currentUser: {
+      id: 1
+      username: 
 }
 ```
