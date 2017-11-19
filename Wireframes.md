@@ -1,5 +1,5 @@
 
-<img src="https://s3-us-west-1.amazonaws.com/loudfog/Home+Page+(Signed+Out).png" alt="alt text" width="200" height="200">
+<img src="https://s3-us-west-1.amazonaws.com/loudfog/Home+Page+(Signed+Out).png" alt="alt text" width="780" height="450">
 
 ![](https://s3-us-west-1.amazonaws.com/loudfog/Home+Page+(Signed+In).png)
 
