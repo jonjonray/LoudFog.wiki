@@ -6,7 +6,7 @@
 
 
 
-![](https://s3-us-west-1.amazonaws.com/loudfog/Sign+In+Modal.png =250px)
+![](https://s3-us-west-1.amazonaws.com/loudfog/Sign+In+Modal.png)
 
 
 
