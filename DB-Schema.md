@@ -26,3 +26,11 @@
 | body|string|not null, indexed,unique|
 | user_id |integer|not null, indexed, foreign key|
 | song_id|integer|not null, indexed, foreign key|
+
+## `likes`
+
+| column name  | data type           | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key|
+| user_id |integer|not null, indexed, foreign key|
+| song_id|integer|not null, indexed, foreign key|
