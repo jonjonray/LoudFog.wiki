@@ -6,9 +6,8 @@
         id: 1,
         name: "Fake Name"
         songs: [1,4,17,21,3],
-        reposts: [5.4.3,9],
         likes: [20,30,4,7],
-        profile_picture_url: "/fake_url"
+        cover_picture_url: "/fake_url"
       }
     }
     songs:{
