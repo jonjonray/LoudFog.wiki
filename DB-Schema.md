@@ -1,4 +1,4 @@
-`<h1> users </h1>`
+# `users`
 
 | column name  | data type           | details  |
 | ------------- |:-------------:| -----:|
