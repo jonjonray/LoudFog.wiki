@@ -32,6 +32,11 @@
   session: {
      currentUser: {
       id: 1
-      username: 
+      username: "Fake Name"
+     }
+  }
+  ui: {
+     loading: true/false
+  }
 }
 ```
