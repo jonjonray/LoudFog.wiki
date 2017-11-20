@@ -22,3 +22,9 @@
 ## Frontend Routes
  + `/login` -  Displays login modal
  + `/signup` - Displays signup modal
+ + `/feed` - Shows all songs once signed in
+ + `/users/:userId` - Display user page with all their songs
+ + `/songs/:songId` - Display song page with comments
+ + `/songs/new` - Displays upload page
+ + `/songs/:songId/edit` - Update song
+
