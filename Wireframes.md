@@ -8,4 +8,6 @@
 
 ![](https://s3-us-west-1.amazonaws.com/loudfog/Song+Page.png)
 
-![](https://s3-us-west-1.amazonaws.com/loudfog/User+(Likes).png)
+![](https://s3-us-west-1.amazonaws.com/loudfog/User+Page+(Likes).png)
+
+![](https://s3-us-west-1.amazonaws.com/loudfog/User+Page+(Songs).png)
