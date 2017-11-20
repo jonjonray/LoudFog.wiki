@@ -28,7 +28,7 @@ USER SHOW PAGE
 - Song Index
   + Same component as above, but reducer will remove all songs from state and only include those that are either liked or uploaded by the user, depending on the option selected. 
 
-** I also want to chat about this part tomorrow, I have a question about two approaches I want to take for this. **
+**I also want to chat about this part tomorrow, I have a question about two approaches I want to take for this.**
 
 - Route `"/users/:userId"`
    + If liked link selected, route changes to `"/users/:userId/liked"`
