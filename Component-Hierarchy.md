@@ -10,6 +10,10 @@ GENERAL
     - Song Index
       + Has a song index container and song index items
       + Manages song slice of state to get this information.
+* Song Player
+   - Song Player Container with access to songs and player slice of state
+   - Remains static across all pages as long as user is signed in. 
+**// I want to talk about this tomorrow, not sure which approach to take**
 * Route `"/"`
 
 USER SHOW PAGE
@@ -20,7 +24,10 @@ USER SHOW PAGE
   + No need for container since the logic for filtering songs will be incorporated into the song reducer
   + User Show Header (presentational, no functionality)
 - Song Index
-  + Same component as above, but reducer will remove all songs from state and only include those that are either liked or uploaded by the user depending on the option selected. 
+  + Same component as above, but reducer will remove all songs from state and only include those that are either liked or uploaded by the user, depending on the option selected. 
+
+**// Want to chat about this part tomorrow, I have a question about two approached I want to take for this. **
+
 - Route `"/users/:userId"`
    + If liked link selected, route changes to `"/users/:userId/liked"`
 
