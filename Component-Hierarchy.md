@@ -1,30 +1,43 @@
 GENERAL
 
-- Logged Out
+* Logged Out
     - Search bar
     - Bannerhead (with sign in and sign up options)
-    - Trending Music Bar
-- Logged In
+* Logged In
     - Nav Bar
-    - Stream page
-    - Right side
-        - Follow Recommendations
-        - Recent Likes
+      + Top Level Component that remains static as long as the user remains logged in.
+      + Displays username at all times
+    - Song Index
+      + Has a song index container and song index items
+      + Manages song slice of state to get this information.
+* Route `"/"`
 
-ARTIST/PROFILE PAGE
+USER SHOW PAGE
 
 - Nav Bar
-- Artist Cover photo
-- Bar with options to follow/share/message
-- Feed with songs
+  + Please see above for details
+- User Show
+  + No need for container since the logic for filtering songs will be incorporated into the song reducer
+  + User Show Header (presentational, no functionality)
+- Song Index
+  + Same component as above, but reducer will remove all songs from state and only include those that are either liked or uploaded by the user depending on the option selected. 
+- Route `"/users/:userId"
+ + If liked link selected, route changes to `"/users/:userId"`
 
-SONG PAGE
+SONG SHOW PAGE
 
-- Header with song info and play button
-- Album art on the right
-- Comments Sections
+- Nav Bar
+  + Please see above for details
+- Song Show
+  + Song Show Container which grabs the relevant song based on the url params and filters the relevant comments from state based on the comments id array in each song object of state.
+  + Song Show header with similar setup to Song Index Item, but due to stylistic differences, will be separate component.
+  + Comments Index displaying all comments available in state and creating a comment index item for each one
+- Route `"/songs/:songId"`
 
 SESSION FORM
 
-- Modal Sign In/Sign Up
+-Session Form
+ + Has a session form container that will change the action and contents of the form depending on whether the user is signing up for signing in. 
+- Modal Sign In/Sign Up Display
 - On sign in, redirects to general page with feed
+- Route `"/users/signup"` or `"/users/signin"`
