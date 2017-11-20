@@ -13,7 +13,9 @@ GENERAL
 * Song Player
    - Song Player Container with access to songs and player slice of state
    - Remains static across all pages as long as user is signed in. 
-** I also want to talk about this tomorrow, not sure which approach to take* *
+
+**I want to talk about this tomorrow, not sure which approach to take**
+
 * Route `"/"`
 
 USER SHOW PAGE
@@ -26,7 +28,7 @@ USER SHOW PAGE
 - Song Index
   + Same component as above, but reducer will remove all songs from state and only include those that are either liked or uploaded by the user, depending on the option selected. 
 
-** Want to chat about this part tomorrow, I have a question about two approached I want to take for this. **
+** I also want to chat about this part tomorrow, I have a question about two approaches I want to take for this. **
 
 - Route `"/users/:userId"`
    + If liked link selected, route changes to `"/users/:userId/liked"`
