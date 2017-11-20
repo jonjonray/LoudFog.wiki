@@ -13,8 +13,12 @@
 
 ### `songs`
  + `GET /api/users/:userId/songs` - returns all of a user's uploaded songs
- + `GET /api/songs` - returns all songs
- + `POST /api/songs` - 
- + `PATCH /api/songs` - 
- + `DELETE /api/songs` - 
+ + `GET /api/songs` - returns all songs (ordered by upload date/time)
+ + `GET /api/songs/:songId` - returns all songs (ordered by upload date/time) and all comments
+ + `POST /api/songs` - upload a song
+ + `PATCH /api/songs` - edit a song
+ + `DELETE /api/songs` - delete a song
 
+## Frontend Routes
+ + `/login` -  Displays login modal
+ + `/signup` - Displays signup modal
