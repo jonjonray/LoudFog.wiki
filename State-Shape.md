@@ -14,6 +14,7 @@
       5: {
         id: 5,
         user_id: 1,
+        title: "This a fake love song"
         likers: [1,2,3,4,5],
         song_url: "/fake_url",
         album_art_url: "/another_fake_url",
@@ -37,6 +38,18 @@
   }
   ui: {
      loading: true/false
+  }
+  player: {
+        song: {
+               id: 5,
+               user_id: 1,
+               title: "This a fake love song"
+               likers: [1,2,3,4,5],
+               song_url: "/fake_url",
+               album_art_url: "/another_fake_url",
+               comments: [6,7,7,8,5]
+        },
+        playing: true/false
   }
 }
 ```
