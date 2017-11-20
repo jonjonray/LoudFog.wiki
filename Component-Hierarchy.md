@@ -13,7 +13,7 @@ GENERAL
 * Song Player
    - Song Player Container with access to songs and player slice of state
    - Remains static across all pages as long as user is signed in. 
-**// I want to talk about this tomorrow, not sure which approach to take**
+** //I also want to talk about this tomorrow, not sure which approach to take* *
 * Route `"/"`
 
 USER SHOW PAGE
