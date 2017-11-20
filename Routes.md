@@ -14,7 +14,7 @@
 ### `songs`
  + `GET /api/users/:userId/songs` - returns all of a user's uploaded songs
  + `GET /api/songs` - returns all songs (ordered by upload date/time)
- + `GET /api/songs/:songId` - returns all songs (ordered by upload date/time) and all comments
+ + `GET /api/songs/:songId` - returns one song and all comments under this song via an association (ordered by post date/time)
  + `POST /api/songs` - upload a song
  + `PATCH /api/songs` - edit a song
  + `DELETE /api/songs` - delete a song
