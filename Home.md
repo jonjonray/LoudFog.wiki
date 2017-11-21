@@ -6,5 +6,5 @@ Welcome to the SoundsLoud wiki!
  + [MVP Checklist](MVP-Checklist)
  + [Routes](Routes)
  + [State Shape](State-Shape)
- + [Wireframes](Wireframes)
+ + [Wireframes](Wire-Frames)
 
