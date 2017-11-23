@@ -1,5 +1,6 @@
 Welcome to the SoundsLoud wiki!
 # LoudFog Design Documents
+[Live Version](https://loudfog.herokuapp.com/#/)
 
  + [Component Hierarchy](Component-Hierarchy)
  + [DB Schema](DB-Schema)
