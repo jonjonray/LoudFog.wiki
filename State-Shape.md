@@ -1,6 +1,5 @@
 ```
 {
-  entities: {
     users:{
       1: {
         id: 1,
@@ -28,8 +27,7 @@
         body: "This is a comment",
         song_id: 5
       }
-    }
-  }
+   }
   session: {
      currentUser: {
       id: 1
